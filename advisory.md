@@ -57,6 +57,4 @@ In this state, `/system/bin/autorun.sh` extracts `/data/local/misc/Arun.zip` (ta
 - Require authenticated/signed service tooling for production mode.
 
 ## Disclosure
-
-- Status: Private / Responsible Disclosure Pending
 - Public release: After vendor response or disclosure deadline
